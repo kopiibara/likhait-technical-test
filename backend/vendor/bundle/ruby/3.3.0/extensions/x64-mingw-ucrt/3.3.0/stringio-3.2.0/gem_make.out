@@ -1,0 +1,20 @@
+current directory: C:/Users/WINDOWS/Documents/REPOSITORY/likhait-technical-test/backend/vendor/bundle/ruby/3.3.0/gems/stringio-3.2.0/ext/stringio
+C:/Ruby33-x64/bin/ruby.exe extconf.rb
+checking for rb_io_mode_t in ruby/io.h... no
+creating Makefile
+
+current directory: C:/Users/WINDOWS/Documents/REPOSITORY/likhait-technical-test/backend/vendor/bundle/ruby/3.3.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260602-22404-39nobi sitelibdir\=./.gem.20260602-22404-39nobi clean
+
+current directory: C:/Users/WINDOWS/Documents/REPOSITORY/likhait-technical-test/backend/vendor/bundle/ruby/3.3.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260602-22404-39nobi sitelibdir\=./.gem.20260602-22404-39nobi
+generating stringio-x64-mingw-ucrt.def
+compiling stringio.c
+linking shared-object stringio.so
+
+current directory: C:/Users/WINDOWS/Documents/REPOSITORY/likhait-technical-test/backend/vendor/bundle/ruby/3.3.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260602-22404-39nobi sitelibdir\=./.gem.20260602-22404-39nobi install
+/usr/bin/install -c -m 0755 stringio.so ./.gem.20260602-22404-39nobi
+
+current directory: C:/Users/WINDOWS/Documents/REPOSITORY/likhait-technical-test/backend/vendor/bundle/ruby/3.3.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260602-22404-39nobi sitelibdir\=./.gem.20260602-22404-39nobi clean

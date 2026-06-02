@@ -1,0 +1,18 @@
+current directory: C:/Users/WINDOWS/Documents/REPOSITORY/likhait-technical-test/backend/vendor/bundle/ruby/3.3.0/gems/nio4r-2.7.5/ext/nio4r
+C:/Ruby33-x64/bin/ruby.exe extconf.rb
+
+current directory: C:/Users/WINDOWS/Documents/REPOSITORY/likhait-technical-test/backend/vendor/bundle/ruby/3.3.0/gems/nio4r-2.7.5/ext/nio4r
+make DESTDIR\= sitearchdir\=./.gem.20260602-22404-obs8r5 sitelibdir\=./.gem.20260602-22404-obs8r5 clean
+make: *** No rule to make target 'clean'.  Stop.
+
+current directory: C:/Users/WINDOWS/Documents/REPOSITORY/likhait-technical-test/backend/vendor/bundle/ruby/3.3.0/gems/nio4r-2.7.5/ext/nio4r
+make DESTDIR\= sitearchdir\=./.gem.20260602-22404-obs8r5 sitelibdir\=./.gem.20260602-22404-obs8r5
+make: Nothing to be done for 'all'.
+
+current directory: C:/Users/WINDOWS/Documents/REPOSITORY/likhait-technical-test/backend/vendor/bundle/ruby/3.3.0/gems/nio4r-2.7.5/ext/nio4r
+make DESTDIR\= sitearchdir\=./.gem.20260602-22404-obs8r5 sitelibdir\=./.gem.20260602-22404-obs8r5 install
+make: Nothing to be done for 'install'.
+
+current directory: C:/Users/WINDOWS/Documents/REPOSITORY/likhait-technical-test/backend/vendor/bundle/ruby/3.3.0/gems/nio4r-2.7.5/ext/nio4r
+make DESTDIR\= sitearchdir\=./.gem.20260602-22404-obs8r5 sitelibdir\=./.gem.20260602-22404-obs8r5 clean
+make: *** No rule to make target 'clean'.  Stop.

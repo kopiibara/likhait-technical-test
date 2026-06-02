@@ -6,6 +6,7 @@ import { MonthNavigation } from "../components/MonthNavigation";
 import CategoryBreakdown from "../components/CategoryBreakdown";
 import { CalendarExpenseTable } from "../components/CalendarExpenseTable";
 import { ExpenseForm } from "../components/ExpenseForm";
+import { sortExpensesByDateDesc } from "../utils/expenseUtils";
 import { Modal, Button } from "../vibes";
 import { COLORS } from "../constants/colors";
 
@@ -53,7 +54,7 @@ const HistoryPage: React.FC = () => {
     try {
       setLoading(true);
       const data = await getExpenses(selectedYear, selectedMonth);
-      setExpenses(data);
+      setExpenses(sortExpensesByDateDesc(data));
     } catch (error) {
       console.error("Error fetching expenses:", error);
     } finally {

@@ -29,6 +29,22 @@ export function formatDate(date: Date): string {
 }
 
 /**
+ * Sort expenses by expense date descending
+ */
+
+export function sortExpensesByDateDesc(expenses: Expense[]): Expense[] {
+  return [...expenses].sort((a, b) => {
+    const dateComparison = b.date.localeCompare(a.date);
+
+    if (dateComparison !== 0) {
+      return dateComparison;
+    }
+
+    return b.created_at.localeCompare(a.created_at);
+  });
+}
+
+/**
  * Get days in month
  */
 export function getDaysInMonth(year: number, month: number): number {
